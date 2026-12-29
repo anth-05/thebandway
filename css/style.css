@@ -588,7 +588,7 @@ h3 {
   text-wrap: balance;
 }
 .fill span {
-  opacity: 0.24;
+  opacity: 0.42;
   transition: opacity 0.25s;
 }
 .fill span.on {
