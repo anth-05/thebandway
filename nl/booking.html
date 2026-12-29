@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <title>Gospelband boeken voor kerk of bruiloft | The Bandway</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Wil je The Bandway boeken voor een dienst, conferentie of bruiloft? Vertel ons waar en wanneer. Aanvragen is vrijblijvend."
+    />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#161513" />
+    <link rel="alternate" hreflang="nl" href="booking.html" />
+    <link rel="alternate" hreflang="en" href="../booking.html" />
+    <link rel="alternate" hreflang="x-default" href="../booking.html" />
+    <meta property="og:title" content="Gospelband boeken voor kerk of bruiloft | The Bandway" />
+    <meta
+      property="og:description"
+      content="Wil je The Bandway boeken voor een dienst, conferentie of bruiloft? Vertel ons waar en wanneer. Aanvragen is vrijblijvend."
+    />
+    <link rel="icon" href="../img/tbw-mark-ink.svg" type="image/svg+xml" />
+    <link rel="preload" href="../fonts/anton.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Naar de inhoud</a>
+    <header class="top">
+      <div class="wrap">
+        <a class="logo" href="index.html" aria-label="The Bandway, home"
+          ><img src="../img/tbw-logo-paper.svg" alt="The Band Way" width="104" height="45"
+        /></a>
+        <nav id="menu" aria-label="Hoofdmenu">
+          <a href="events.html">Events</a><a href="about.html">Over ons</a
+          ><a class="mob" href="booking.html">Boeken</a>
+        </nav>
+        <div class="lang" role="group" aria-label="Taal">
+          <a href="../booking.html" lang="en" hreflang="en">EN</a
+          ><a href="booking.html" aria-current="true" lang="nl" hreflang="nl">NL</a>
+        </div>
+        <button class="burger" aria-expanded="false" aria-controls="menu" data-o="Menu" data-c="Sluit">
+          Menu
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="phero">
+        <div class="wrap">
+          <h1>Boek The Bandway</h1>
+          <p class="lead">Vertel ons waar en wanneer. Aanvragen is vrijblijvend.</p>
+        </div>
+      </section>
+      <section class="sec">
+        <div class="wrap two">
+          <div>
+            <h2>Je aanvraag</h2>
+            <p class="lead" style="margin-top: 20px">
+              Kerken betalen geen vast bedrag, alleen het vervoer waar dat kan. Voor bruiloften en feesten
+              spreken we vooraf een prijs af.
+            </p>
+            <p style="margin-top: 24px">
+              Liever een bericht?
+              <a class="link" href="https://www.instagram.com/bandway.nl/">Instagram @bandway.nl</a>
+            </p>
+          </div>
+          <form
+            novalidate
+            data-leeg="Vul dit nog even in."
+            data-mail="Dit e-mailadres klopt niet helemaal."
+            data-klaar="Placeholder: hier komt jullie bedankbericht. Er is nog niets verstuurd, want we moeten jullie e-mailadres nog koppelen."
+          >
+            <div class="">
+              <label for="naam">Je naam</label
+              ><input
+                id="naam"
+                name="naam"
+                type="text"
+                autocomplete="name"
+                required
+                aria-describedby="naam-e"
+              />
+              <p class="err" id="naam-e" role="alert"></p>
+            </div>
+            <div class="">
+              <label for="email">E-mailadres</label
+              ><input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+                aria-describedby="email-e"
+              />
+              <p class="err" id="email-e" role="alert"></p>
+            </div>
+            <div class="full">
+              <label for="org">Kerk of organisatie <span>(mag later)</span></label
+              ><input id="org" name="org" type="text" autocomplete="organization" />
+            </div>
+            <div class="">
+              <label for="datum">Datum <span>(mag later)</span></label
+              ><input id="datum" name="datum" type="date" />
+            </div>
+            <div class="">
+              <label for="plaats">Plaats</label
+              ><input id="plaats" name="plaats" type="text" required aria-describedby="plaats-e" />
+              <p class="err" id="plaats-e" role="alert"></p>
+            </div>
+            <div class="full">
+              <label for="soort">Wat voor event is het?</label
+              ><select id="soort" name="soort">
+                <option>Kerkdienst</option>
+                <option>Conferentie of worshipprogramma</option>
+                <option>Bruiloft</option>
+                <option>Verjaardag of babyopdracht</option>
+                <option>Bedrijfsevent</option>
+                <option>Iets anders</option>
+              </select>
+            </div>
+            <div class="full">
+              <label for="bericht">Vertel over de avond <span>(mag later)</span></label
+              ><textarea id="bericht" name="bericht"></textarea>
+            </div>
+            <div class="hp" aria-hidden="true">
+              <label for="web">Website</label><input id="web" name="web" tabindex="-1" autocomplete="off" />
+            </div>
+            <div class="full"><button class="btn">Verstuur aanvraag</button></div>
+            <p class="sent full" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="fgrid">
+          <div>
+            <img src="../img/tbw-logo-paper.svg" alt="The Band Way" width="180" height="78" />
+            <p style="margin-top: 20px">Gospelband uit Den Haag.</p>
+          </div>
+          <div>
+            <h3>Pagina’s</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="events.html">Events</a></li>
+              <li><a href="about.html">Over ons</a></li>
+              <li><a href="booking.html">Boeken</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <ul>
+              <li><a href="https://www.instagram.com/bandway.nl/">Instagram @bandway.nl</a></li>
+              <li><a href="booking.html">Stuur een aanvraag</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="legal">
+          <p>
+            Concept door Branch. De foto is een placeholder van Jacob Bentzinger (Unsplash). Die vervangen we
+            door jullie eigen foto’s.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <button class="up" aria-label="Naar boven">↑</button>
+    <script src="../js/main.js"></script>
+  </body>
+</html>
